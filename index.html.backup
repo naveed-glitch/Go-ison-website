@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<link href="/vite.svg" rel="icon" type="image/svg+xml"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Go Ison — B2B Recruitment &amp; Staffing Solutions (USA)</title>
+<meta content="Go Ison provides US-focused B2B recruitment and staffing solutions — full-time, contract, and specialized hiring for data and tech teams." name="description"/></head>
+<body>
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <h1>Go Ison — B2B Recruitment & Staffing Solutions (USA)</h1>
+      <p class="lead">Partner with a trusted US-focused staffing partner that delivers quality full-time, contract, and freelance talent—fast.</p>
+      <a href="/contact.html" class="btn-primary">Partner With Us</a>
+    </div>
+  </header>
+
+  <!-- QUICK INTRO -->
+  <section id="quick-intro" class="container">
+    <h2>Staffing Designed for Companies — Not Candidates</h2>
+    <p>Go Ison helps technology and data-driven businesses in the United States scale their teams with vetted professionals. We specialize in data analytics, software engineering, product management, and marketing — offering full-time hires, contract staffing, and specialized recruitment for enterprise needs.</p>
+  </section>
+
+  <!-- OUR PROCESS -->
+  <section id="process" class="container">
+    <h2>Our Client-Centered Process</h2>
+    <ol>
+      <li><strong>Discovery:</strong> We align with your hiring goals, culture, and technical requirements.</li>
+      <li><strong>Sourcing & Screening:</strong> Dedicated sourcers and technical screeners deliver pre-vetted shortlists.</li>
+      <li><strong>Interview & Placement:</strong> We coordinate interviews, negotiate offers, and support onboarding.</li>
+      <li><strong>Ongoing Support:</strong> Post-placement check-ins and optional managed contracts to ensure retention.</li>
+    </ol>
+  </section>
+
+  <!-- SERVICES OVERVIEW -->
+  <section id="services" class="container">
+    <h2>Services for Businesses</h2>
+    <ul>
+      <li><strong>Full-Time Hiring</strong> — Permanent placements with vetted candidates and cultural fit assessments.</li>
+      <li><strong>Contract & Freelance Staffing</strong> — Flexible talent for short-term projects or scaling sprints.</li>
+      <li><strong>Specialized Recruitment</strong> — Niche roles in data, analytics, AI/ML, and cloud engineering.</li>
+      <li><strong>Recruitment Process Outsourcing (RPO)</strong> — End-to-end hiring handled by our team.</li>
+    </ul>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="container">
+    <h2>Client Success Stories</h2>
+    <blockquote>
+      “Go Ison helped us ramp up our analytics team within 6 weeks. Their candidates were technically strong and matched our culture.” — Head of Data, US FinTech
+    </blockquote>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact-cta" class="container">
+    <h2>Ready to Hire?</h2>
+    <p>Book a free consultation to discuss your hiring needs and receive a custom sourcing plan.</p>
+    <a href="/contact.html" class="btn-secondary">Book Consultation</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="container">
+    <p>&copy; 2025 Go Ison — B2B Recruitment & Staffing Solutions. All rights reserved.</p>
+  </footer>
+</body>
